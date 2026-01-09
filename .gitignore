@@ -36,6 +36,10 @@ yarn-error.log
 /libpeerconnection.log
 testem.log
 /typings
+node_modules/
+dist/
+.env
+.angular/
 
 # System files
 .DS_Store

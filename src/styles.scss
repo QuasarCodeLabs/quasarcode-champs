@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+/* Carga la fuente de Google */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap');
+
+/* Configuración global de fuentes */
+* {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Importación de Tailwind CSS v4 */
+/* Nota: Si usas Sass, Tailwind recomienda importar el CSS directamente */
+@import "tailwindcss";
+
+.bg-glow {
+  background: radial-gradient(circle, rgba(0, 200, 255, 0.6) 10%, rgba(2, 255, 255, 1) 90%);
+}

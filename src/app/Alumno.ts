@@ -1,0 +1,4 @@
+interface Alumno {
+  legajo: string;
+
+}

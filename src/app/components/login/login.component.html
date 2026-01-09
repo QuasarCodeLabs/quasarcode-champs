@@ -1,0 +1,62 @@
+<section class="flex flex-col items-center justify-center space-y-4">
+  <mat-slide-toggle (change)="onToggleChange($event);"></mat-slide-toggle>
+  @if (!toggleValue){
+    <h3 class="text-center mb-1"> Sign Up</h3>
+    <form [formGroup]="formSingUp" (ngSubmit)="onSingUpSubmit()" class="space-y-4">
+  <div class="flex flex-col">
+  <mat-label class="mb-1 font-medium" for="name">Name</mat-label>
+  <input  class="p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+          matInput id="name" type="text" placeholder="Enter your username" name="name"
+          required formControlName="name">
+  </div>
+  <div class="flex flex-col">
+  <mat-label class="mb-1 font-medium" for="email">Email</mat-label>
+  <input matInput id="email" type="email" placeholder="Enter your email" name="email"
+         required formControlName="email"
+         class="p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+  </div>
+  <div class="flex flex-col">
+    <mat-label  class="mb-1 font-medium" for="password">Password</mat-label>
+  <input matInput id="password" type="password" placeholder="Enter your password" name="password"
+         required formControlName="password"
+         class="p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+  </div>
+  <div class="flex flex-col">
+  <mat-label  class="mb-1 font-medium" for="password2">Confirm Password</mat-label>
+  <input matInput id="password2" type="password" placeholder="Enter the same password"
+         name="password2" required formControlName="password2"
+         class="p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+  </div>
+    <button mat-raised-button color="primary" type="submit"
+            class="w-full py-2 mt-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Submit</button>
+    </form>
+    <img class="max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg h-auto object-contain animate-pulse" src="/assets/logo_sport_players_transparent.PNG" alt="Cargando...">
+
+  }
+
+</section>
+@if (toggleValue){
+  <section class="flex flex-col items-center justify-center space-y-4">
+    <h3 class="text-center mb-1"> Sign In</h3>
+    <form [formGroup]="formSingUp" (ngSubmit)="onSingUpSubmit()" class="space-y-4">
+      <div class="flex flex-col">
+        <mat-label class="mb-1 font-medium" for="email">Email</mat-label>
+        <input matInput id="email" type="email" placeholder="Enter your email" name="email"
+               required formControlName="email"
+               class="p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div class="flex flex-col">
+        <mat-label  class="mb-1 font-medium" for="password">Password</mat-label>
+        <input matInput id="password" type="password" placeholder="Enter your password" name="password"
+               required formControlName="password"
+               class="p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <button mat-raised-button color="primary" type="submit"
+              class="w-full py-2 mt-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Submit</button>
+
+    </form>
+    <img class="max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg h-auto object-contain animate-pulse" src="/assets/logo_sport_players_transparent.PNG" alt="Cargando...">
+
+  </section>
+
+}
